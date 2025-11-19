@@ -1,0 +1,31 @@
+<div class="t">
+    <div class="contact">
+        <h3>Sign Up</h3>
+        <form>
+            <input #Fname class="input" type="text"  class="name" placeholder="First Name" required>
+            <input #Lname class="input" type="text"  class="name" placeholder="Last Name" required>
+            <input #email class="input" type="email"  class="name" placeholder="Email" required>
+
+            <input #passw class="input" type="password"  class="name" placeholder="Password" required>
+            <input #phone class="input subject" type="number"placeholder="phone number" required>
+            <select name="cars" id="cars" class="input subject">
+                <optgroup label="Egypt">
+                 <option>cairo</option>
+                 <option>Alex</option>
+                 <option>Elqanater</option>
+                 <optgroup label="Saudi arabia">
+                 <option>Riyadh</option>
+                 <option>Mecca</option>
+                 <option>Madina El Monawara</option>
+                 <optgroup label="UAE">
+                 <option>Abu Dhabi</option>
+                 <option>Dubai</option>
+                 <option>Sharjah</option>
+             </select>
+            <button class="input" type="submit"  class="btn btn-info" (click)="getEmail(email.value, passw.value)" >Sign Up</button>
+        </form>
+    </div>
+    <div class="cop row justify-content-center">
+        <p >Copy Right 2024 &copy; By  <span>  Bakr Eldeeb  </span>  All Rights Reserved</p>
+    </div>
+</div>

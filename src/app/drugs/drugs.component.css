@@ -1,0 +1,123 @@
+
+.t{
+    overflow: hidden;
+}
+.t {
+    background-image: url('../../../public/assets/m1.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+  }
+.back img{
+    height: 100vh;
+    width: 100%;
+    
+}
+.back{
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+}
+.front{
+    position: absolute;
+    top: 0;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.2);
+    height: 100%;
+    width: 100%;
+}
+.front h1{
+    width: 80%;
+    margin: auto;
+    margin-top: 20%;
+    font-size: 4rem;
+    text-align: center;
+    font-family: lora;
+    text-transform: uppercase;
+    color: #f0f8ff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    font-style: italic;
+
+}
+.front p{
+    width: 80%;
+    margin: auto;
+    /* margin-top: 10%; */
+    font-size: 4rem;
+    text-align: center;
+    font-family: lora;
+    font-style: italic;
+    color: #f0f8ff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);}
+
+    .fa-capsules{
+        font-size: 3rem;
+        padding: 10px;
+        color: #00d5ff;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    }
+
+.card h5{
+    font-size: 1.6rem;
+    text-align: center;
+    font-family: lora;
+    /* text-transform: uppercase; */
+    color: #F9FAFB;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    font-style: italic;
+}
+.card p{
+    color: #333333;
+    font-size: 1.4rem;
+    text-align: center;
+    font-family: lora;
+    /* text-transform: uppercase; */
+    color: #F9FAFB;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    font-style: italic;
+}
+span{
+    color: black;
+}
+
+.card{
+    border: 2px solid #ffffff;
+    background-color: #c3c3c386;
+    color: white;
+
+}
+.btn{
+    border: 2px solid #007d96;
+    width: 60%;
+    background-color: #ffffff00;
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    font-family: lora;
+    font-style: italic;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    transition: all 0.5s;
+}
+.btn:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.1);
+}
+.s{
+    padding-top: 80px;
+}
+.ourproducts{
+    text-align: center;
+    
+}
+.ourproducts h3{
+    background-color: blue;
+    width: 600PX;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    font-family: lora;
+    font-weight: bolder;
+    font-style: italic;
+}

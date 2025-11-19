@@ -1,0 +1,30 @@
+<div class="t">
+    <div class="back">
+        <img src="../assets/dbg.jpg" alt="">
+        <div class="front">
+            <h1>MedLink <br></h1>
+            <p> From Your Doctor to Your Doorstep <br> Review Your Medications and Doses</p>
+            <div class="d-flex w-25 m-auto justify-content-between">
+            </div>
+        </div>
+      </div>
+      <div class="s">
+        <div class="ourproducts d-flex justify-content-center p-2">
+            <h3>YOUR DRUGS</h3>
+        </div>
+    </div>    
+    <div class="container" *ngIf="prescriptions$ | async as prescriptions">
+         
+<div class="card" *ngFor="let p of prescriptions">
+    <h2>Dr . {{ p.patient }} </h2>
+    <div class="card__content">
+      <p class="card__title">{{p.spec}}
+      </p><p class="card__description">{{ p.drug }}  &nbsp; {{ p.dose }} </p>
+    </div>
+  </div>
+  
+    </div>
+    
+</div>
+      
+

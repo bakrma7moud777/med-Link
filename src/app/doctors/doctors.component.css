@@ -1,0 +1,156 @@
+.t {
+    background-image: url('../doctors/bgd.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+  }
+
+/********************select*******************/
+.select{
+    position: relative;
+    width:80%;
+    margin: auto;
+    padding: 40px;
+    border: 2px solid blue;
+   top: 100px;
+   border-radius: 200px;
+}
+.select h2{
+    text-align: center;
+    padding: 5px;
+    font-family: lora;
+    color: black;
+    font-variant: small-caps;
+    font-style: italic;
+    background-color: #e6e5e9;
+    width: 50%;
+    margin: auto;
+    border-radius: 50px;
+}
+.h2{
+    padding-bottom: 10px;
+}
+.form-select{
+    background-color: #e6e5e9;
+    border: 2px solid blue;
+    height: 50px;
+    border-radius: 100px;
+    color: black;
+    font-weight: bold;
+    font-style: italic;
+}
+  option{
+    text-align: center;
+    color: black;
+  }
+/***************our doctors style***********/
+.s{
+    padding-top: 150px;
+}
+.ourproducts{
+    text-align: center;
+    
+}
+.ourproducts h3{
+    background-color: blue;
+    width: 600PX;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    font-family: lora;
+    font-weight: bolder;
+    font-style: italic;
+}
+/*****************doctors style***************/
+
+.back{
+    width: 80%;
+    margin: auto;
+    margin-top: 0;
+    height: 270px;
+    background-color: blue;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+    color: black;
+    border-radius: 10px;
+}
+.front{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background-color: #e6e5e9;
+    transform-origin: bottom left;
+    transform: skew(-45deg, 0deg);
+}
+.pic{
+    float: left;
+    width: 20%;
+    transform: skew(45deg, 0deg) translate(-125px ,50px);
+}
+.pic img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.alex{
+    transform: skew(45deg, 0deg) translate(-125px ,30px);
+    width: 50%;
+    margin-left: 200px;
+}
+.alex h6{
+    font-size: var(--font-size-h6);
+    margin-bottom: 15px;
+}
+.alex a{
+    color: black;
+}
+.alex i{
+    float: left;
+    padding-right: 5px;
+}
+
+.alex p{
+    font-size: 16px;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+.list-group{
+    right : 10px;
+    top: 10px;
+    bottom: 10px;
+    position: absolute;
+    width: 100px;
+    height: 100%;
+    color: white;
+}
+.list-group-item {
+    background-color: blue;
+    color: white;
+
+}
+.list-group-item:hover{
+    background-color: white;
+    color: black;
+    transform: scale(1.1);
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+.fa-star{
+    color: gold;
+    font-size: 1.6rem;
+    z-index: 40;
+}
+.bbb{
+    position: absolute;
+    left: 50%
+}
+
+
+
+
+
+  

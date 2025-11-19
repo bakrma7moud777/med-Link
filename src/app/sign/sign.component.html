@@ -1,0 +1,19 @@
+<div class="t">
+    <div class="contact">
+        <h3>SIGN IN</h3>
+        <form class="form">
+            <input #email class="input" type="email"  class="name" placeholder="Email" required>
+
+          <input #passw class="input" type="password"  class="name" placeholder="Password" required>
+          <input #phone class="input subject" type="number"placeholder="phone number" required>
+          <input #add class="input" type="text" class="msg" placeholder="Shipping Addres" required>
+          <button class="input form-control" type="submit"  class="btn btn-info" (click)="getEmail(email.value,passw.value,phone.value,add.value)"  (click)="checkall()">SIGN IN</button>  
+        </form>
+        <a class="link-light" href="signup()">sign up</a>
+
+    </div>
+    <div class="cop row justify-content-center">
+        <p >Copy Right 2024 &copy; By  <span>  Bakr Eldeeb  </span>  All Rights Reserved</p>
+    </div>
+    
+</div>

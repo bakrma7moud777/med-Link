@@ -1,0 +1,54 @@
+<div class="t">
+    <div class="back">
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../assets/c4.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/c5.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/c6.jpg" class="d-block w-100" alt="...">
+              </div>
+            </div>
+          </div>
+    </div>
+    <div class="front">
+        <h2>MedLink</h2>
+        <p class="p1">Manage Your Care </p>
+        <p class="p2">Anytime. Anywhere</p>
+    </div>
+</div>
+<div class="containeer">
+    <div class="s">
+        <div class="ourproducts d-flex justify-content-center p-2">
+            <h3>Your Appointment</h3>
+        </div>
+    </div>
+    <div class="table">
+        <table class="table">
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Name</th>
+                <th scope="col">Specialty</th>
+                <th scope="col">Where</th>
+                <th scope="col">Time</th>
+                <th scope="col">Fees</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let ap of appoints; let i=index">
+                <th scope="row">{{i+1}}</th>
+                <td>{{ap.name}}</td>
+                <td>{{ap.spec}}</td>
+                <td><a href="">{{ap.add}}</a></td>
+                <td>{{ap.app}}</td>
+                <td>{{ap.fees}}</td>
+              </tr>
+          
+            </tbody>
+          </table>
+    </div>
+</div>

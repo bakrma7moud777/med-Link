@@ -1,0 +1,30 @@
+<div class="t">
+  <div class="back">
+    <img src="../assets/m2.jpeg" alt="">
+    <div class="front">
+        <h1>MedLink <br></h1>
+        <p> We Bring the Pharmacy to Your Doorstep</p>
+        <div class="d-flex w-25 m-auto justify-content-between">
+        </div>
+    </div>
+  </div>
+<div class="container">
+  <div class="s">
+    <div class="ourproducts d-flex justify-content-center p-2">
+        <h3>OUR DRUGS</h3>
+    </div>
+</div>
+<div class="row justify-content-evenly">
+  <div class="card col-3 col-3 m-2" *ngFor="let drug of drugs">
+    <div class="card-body text-center">
+      <i class="fa-solid fa-capsules"></i>
+      <h5 class="card-title">{{drug.brand_name}}</h5>
+      <p class="card-text"> Scientific Name : <span>{{drug.generic_name}}</span></p>
+      <p class="card-text">Dose in gram : <span>{{drug.dose}}</span></p>
+      <p class="card-text">Price : <span>{{drug.price_EGP}} 💵</span></p>
+      <button  class="btn" (click)="getdrug(drug.brand_name,drug.generic_name,drug.dose,drug.price_EGP)">Add to cart</button>
+    </div>
+  </div>
+</div>
+</div>
+</div>

@@ -1,0 +1,42 @@
+<div class="t">
+    <div class="back">
+        <img src="../assets/bgd.jpg" alt="">
+    </div>
+    <div class="front">
+        <h1>MedLink</h1>
+        <p class="p1">Your Cart, Your Care </p>
+        <p class="p2">Fast, Safe, and Always in Reach.</p>
+    </div>
+</div>
+<div class="containeer">
+    <div class="s">
+        <div class="ourproducts d-flex justify-content-center p-2">
+            <h3>Your Cart</h3>
+        </div>
+    </div>
+    <div class="table">
+        <table class="table">
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Name</th>
+                <th scope="col">Sentific name</th>
+                <th scope="col">dose</th>
+                <th scope="col">price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let ap of drugs; let i=index">
+                <th scope="row">{{i+1}}</th>
+                <td>{{ap.name1}}</td>
+                <td>{{ap.name2}}</td>
+                <td><a href="">{{ap.dose}}</a></td>
+                <td>{{ap.price}}</td>
+                <td><button class="btn btn-danger" (click)="delete()">delete</button></td>
+                
+              </tr>
+          
+            </tbody>
+          </table>
+    </div>
+</div>

@@ -1,0 +1,93 @@
+/******** carousel style ************/
+
+.carousel-inner{
+    
+    height: 90vh;
+}
+
+.front h2{
+    font-size: 6rem;
+    font-variant: small-caps;
+    font-family: lora;
+    font-style: italic;
+    color: #a5f3fc  ;
+}
+.front p{
+    font-size: 3rem;
+    font-family: lora;
+    font-weight: bolder;
+    font-style: italic;
+    color: #a5f3fc ;
+}
+.p1{
+    width: 70%;
+}
+.p2{
+    width: 70%;
+    margin-left: 20%;
+    margin-top: -40px;
+    text-align: right;
+}
+/***************our doctors style***********/
+.s{
+    padding-top: 50px;
+}
+.ourproducts{
+    text-align: center;
+    
+}
+.ourproducts h3{
+    background-color: blue;
+    width: 600PX;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    font-family: lora;
+    font-weight: bolder;
+    font-style: italic;
+}
+/************** table style *************/
+th{
+    font-family: lora;
+    font-weight: bolder;
+    font-style: italic;
+}
+.back img{
+    height: 100vh;
+    width: 100%;
+    
+}
+.back{
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+}
+.front{
+    position: absolute;
+    top: 0;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.2);
+    height: 100%;
+    width: 100%;
+}
+.front h1{
+    width: 80%;
+    margin: auto;
+    margin-top: 15%;
+    font-size: 5rem;
+    text-align: center;
+    font-family: lora;
+    text-transform: uppercase;
+    color: #f0f8ff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    font-style: italic;
+
+}
+.front p{
+   
+    /* margin-top: 10%; */
+    font-size: 4rem;
+    font-family: lora;
+    font-style: italic;
+    color: #f0f8ff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);}

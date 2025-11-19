@@ -1,0 +1,59 @@
+nav{
+    position: fixed;
+    z-index: 15;
+    width: 100%;
+    background-color: #041a40;
+}
+a{
+    color: white;
+}
+
+.navbar-brand{
+    width: 100px;
+}
+
+.i{
+    color: white;
+    font-size: 2rem;
+    padding-right: 30px;
+    transition: all 0.5s;
+}
+.i:hover{
+   
+    transform: scale(1.1);
+}
+.nav-item{
+    padding-left: 20px;
+
+}
+.n{
+  width: 100px;
+  text-align: center;
+}
+.nav-link{
+    font-size: 1.3rem;
+    font-family: mora;
+    transition: all 0.5s;
+}
+.nav-link:hover{
+    transform: scale(1.2);
+    color: white;
+}
+.activ{
+    transform: scale(1.2);
+    color: #77a8ac;
+}
+.logo :hover{
+    transform: scale(1);
+    
+}
+.logo{
+    font-size: 2rem;
+    
+}
+.log {
+    font-size: 1.5rem;
+    font-family: lora;
+    font-style: italic;
+    text-decoration: none;
+}

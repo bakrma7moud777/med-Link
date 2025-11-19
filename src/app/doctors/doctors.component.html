@@ -1,0 +1,69 @@
+<div class="t">
+
+  <!------------ filter doctors ------------->
+  <div class="select row container">
+    <div class="h2">
+      <h2>Select Your Choices</h2>
+    </div>
+    <div class="sel col-6">
+      <select class="form-select" aria-label="Default select example" (change)="onspecChange($event)">
+        <option disabled selected>Select Doctor Specialty</option>
+        <option *ngFor="let s of spec" [value]="s.sp">{{ s.sp }}</option>
+      </select>
+    </div>
+    <div class="sel col-6">
+      <select class="form-select" aria-label="Default select example" (change)="ontownChange($event)">
+        <option disabled selected>Select Your Town</option>
+        <option *ngFor="let t of area" [value]="t.name">{{ t.name }}</option>
+      </select>
+    </div>
+  </div>
+  
+  <!-------------- end filter --------------->
+<div class="s">
+    <div class="ourproducts d-flex justify-content-center p-2">
+        <h3>OUR DOCTORS</h3>
+    </div>
+</div>
+<div class="container p-3">
+    <div class="feedback" id="Testimonial" *ngFor="let doctor of filteredDoc2; let doctorIndex = index">
+      <div class="back">
+        <div class="front">
+          <div class="pic">
+            <img src={{doctor.image}}>
+          </div>
+          <div class="alex">
+            <h5>{{doctor.name}}</h5>
+            <h6>{{doctor.specialty}}</h6>
+            <a href={{doctor.mapLink}}><h6>Address: {{doctor.address}}</h6></a>
+            <h6>Phone: {{doctor.phone}}</h6>
+            
+            <h6>Fees: {{doctor.fees}}</h6>
+            
+            
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="list-group w-25">
+          <button 
+            class="list-group-item list-group-item-action"
+             
+            [innerText]="bookedIndex[doctorIndex] === i ? 'Appointment Booked' : a.time"
+            (click)="appointment($event, doctorIndex, i)"
+            *ngFor="let a of appoint; let i = index"
+            [disabled]="bookedIndex[doctorIndex] === null"
+            [ngClass]="{
+              'disabled': disabledButtons.has(doctorIndex + '-' + i)
+            }">
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+</div>
